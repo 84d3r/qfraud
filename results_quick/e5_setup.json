@@ -1,0 +1,31 @@
+{
+  "qsvm": {
+    "kind": "Z",
+    "reps": 1,
+    "entanglement": "none",
+    "alpha": 1.0
+  },
+  "vqc": {
+    "fm": "Z",
+    "fm_reps": 1,
+    "ansatz_reps": 2
+  },
+  "shots": 1024,
+  "setups": {
+    "small": {
+      "n_train": 30,
+      "n_test": 60,
+      "seeds": [
+        0
+      ]
+    },
+    "hw": {
+      "n_train": 12,
+      "n_test": 40,
+      "seeds": [
+        0
+      ]
+    }
+  },
+  "vqc_test": 100
+}

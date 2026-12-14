@@ -1,0 +1,12 @@
+# Tested with Python 3.13, qiskit 2.6.3, qiskit-machine-learning 0.9.1,
+# qiskit-aer 0.18.4, qiskit-ibm-runtime 0.52.1, scikit-learn 1.9.1, xgboost 3.4.1
+qiskit>=2.1,<3
+qiskit-machine-learning>=0.9,<0.10
+qiskit-aer>=0.17
+qiskit-ibm-runtime>=0.40
+scikit-learn>=1.5
+xgboost>=2.0
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+psutil
